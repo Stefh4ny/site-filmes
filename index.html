@@ -1,0 +1,86 @@
+!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guiminamflix | O Estranho Mundo de Jack</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom scrollbar for horizontal categories */
+        .categoria-videos::-webkit-scrollbar {
+            height: 8px;
+        }
+        .categoria-videos::-webkit-scrollbar-track {
+            background: #2D3748;
+        }
+        .categoria-videos::-webkit-scrollbar-thumb {
+            background-color: #718096;
+            border-radius: 4px;
+            border: 2px solid #2D3748;
+        }
+        /* Style for the iframe to ensure responsive sizing */
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-900 text-white min-h-screen">
+    <header class="bg-black p-4 text-center text-4xl font-bold tracking-widest uppercase shadow-lg">
+        GUIMINAMFLIX
+    </header>
+
+    <section class="chamada flex flex-col lg:flex-row items-center justify-center p-8 gap-8 bg-gray-800 m-4 rounded-xl shadow-2xl">
+        <div class="chamada-texto text-center lg:text-left">
+            <h1 class="text-5xl md:text-6xl font-bold mb-4">O ESTRANHO MUNDO DE JACK</h1>
+            <p class="text-xl md:text-2xl text-purple-400 font-medium">#timburton #oestranhomundodejack</p>
+        </div>
+
+        <div class="video-wrapper w-full lg:w-3/5 xl:w-1/2 rounded-xl overflow-hidden shadow-xl">
+            <iframe
+                src="https://www.youtube.com/embed/5U2f75a3lWw?si=m5l9W9S9j3a9_o5v"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <section class="categoria p-8">
+        <h2 class="text-3xl font-bold mb-6">Outros Filmes de Tim Burton</h2>
+        <div class="categoria-videos flex overflow-x-auto gap-4 p-4">
+            <a href="https://www.youtube.com/watch?v=Fj-yLzN23_4" class="flex-shrink-0 w-64 rounded-lg overflow-hidden shadow-lg transform transition-transform hover:scale-105">
+                <img src="https://img.youtube.com/vi/Fj-yLzN23_4/maxresdefault.jpg" alt="A Noiva-Cadáver" class="w-full h-auto" />
+            </a>
+            <a href="https://www.youtube.com/watch?v=i9437W61X0E" class="flex-shrink-0 w-64 rounded-lg overflow-hidden shadow-lg transform transition-transform hover:scale-105">
+                <img src="https://img.youtube.com/vi/i9437W61X0E/maxresdefault.jpg" alt="Os Fantasmas Se Divertem" class="w-full h-auto" />
+            </a>
+            <a href="https://www.youtube.com/watch?v=yvG1064l5zY" class="flex-shrink-0 w-64 rounded-lg overflow-hidden shadow-lg transform transition-transform hover:scale-105">
+                <img src="https://img.youtube.com/vi/yvG1064l5zY/maxresdefault.jpg" alt="Edward Mãos de Tesoura" class="w-full h-auto" />
+            </a>
+            <a href="https://www.youtube.com/watch?v=Jm_Y3n_fR1U" class="flex-shrink-0 w-64 rounded-lg overflow-hidden shadow-lg transform transition-transform hover:scale-105">
+                <img src="https://img.youtube.com/vi/Jm_Y3n_fR1U/maxresdefault.jpg" alt="Frankenweenie" class="w-full h-auto" />
+            </a>
+            <a href="https://www.youtube.com/watch?v=hN2N_p_f2oI" class="flex-shrink-0 w-64 rounded-lg overflow-hidden shadow-lg transform transition-transform hover:scale-105">
+                <img src="https://img.youtube.com/vi/hN2N_p_f2oI/maxresdefault.jpg" alt="Alice no País das Maravilhas" class="w-full h-auto" />
+            </a>
+        </div>
+    </section>
+
+</body>
+</html>
